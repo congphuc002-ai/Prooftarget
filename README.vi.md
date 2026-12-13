@@ -10,4 +10,4 @@
 
 Free xử lý tại máy và giới hạn 100 dòng dữ liệu mỗi tệp. Xem điều khoản và quyền riêng tư trong ZIP. Không công bố kho mã nguồn phát triển. JavaScript bên trong HTML chạy trên trình duyệt có thể xem được.
 
-Beta đã được thử bằng Chromium/Linux; chưa có kết quả Windows 11 cho đúng ZIP khách hàng **0.16.2**. Pro phát hành riêng; repo này không nhận thanh toán.
+Beta đã được thử bằng Chromium/Linux; Bản Free 0.16.2 giải nén từ ZIP đúng mã đã qua hai ca CSV mẫu trên Edge 159/Windows 11 trong phiên tự động: ca sai phát hiện một thay đổi bị bỏ sót và hai thay đổi ngoài kế hoạch; ca đã sửa khớp. Chưa thử đường tải GitHub hay checkout. Pro phát hành riêng; repo này không nhận thanh toán.
