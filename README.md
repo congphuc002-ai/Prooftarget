@@ -1,6 +1,6 @@
 # ProofTarget Free 0.16.2 beta
 
-[Tiếng Việt](README.vi.md) · [Release v0.16.2-beta.1](../../releases/tag/v0.16.2-beta.1)
+[Tiếng Việt](README.vi.md) · [Release v0.16.2-beta.1](https://github.com/congphuc002-ai/Prooftarget/releases/tag/v0.16.2-beta.1)
 
 Check whether the edits in a returned CSV match a separately approved list. ProofTarget flags both missed edits and changes outside the plan using a stable ID, even when rows move. It checks supplied files, not who made the edits or what happened between snapshots.
 
