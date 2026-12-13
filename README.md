@@ -12,6 +12,6 @@ Check whether the edits in a returned CSV match a separately approved list. Proo
 
 Free accepts up to 100 data rows per file. Selected data is processed locally. Read the terms and privacy notice inside the ZIP; Free is not open source and the development repository is not published. The browser JavaScript in the app can be inspected.
 
-This beta was tested in Chromium on Linux. Windows 11 validation of the extracted **0.16.2** customer ZIP is not yet recorded. Keep backups and review results before relying on them.
+This beta was tested in Chromium on Linux. The exact extracted Free 0.16.2 ZIP passed a CSV smoke test in automated Edge 159 on Windows 11: the mismatched fixture found one missed and two unexpected changes; the corrected fixture agreed. This was a local automated test, not a GitHub download, full Windows Pro test or checkout. Keep backups and review results before relying on them.
 
 Pro is distributed separately. No checkout is enabled from this repository.
