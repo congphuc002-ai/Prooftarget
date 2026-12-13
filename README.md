@@ -14,4 +14,6 @@ Free accepts up to 100 data rows per file. Selected data is processed locally. R
 
 This beta was tested in Chromium on Linux. The exact extracted Free 0.16.2 ZIP passed a CSV smoke test in automated Edge 159 on Windows 11: the mismatched fixture found one missed and two unexpected changes; the corrected fixture agreed. This was a local automated test, not a GitHub download, full Windows Pro test or checkout. Keep backups and review results before relying on them.
 
-Pro is distributed separately. No checkout is enabled from this repository.
+## ProofTarget Pro
+
+[Upgrade to ProofTarget Pro on Gumroad](https://congphuc.gumroad.com/l/uylgw) · **USD 5.99 one-time**. Pro adds up to 10,000 rows per file, shareable reports and review of compatible JSON workflow evidence. The Free download above stays free and does not require an account.
