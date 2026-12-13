@@ -1,5 +1,5 @@
 # 0.16.2 · Offline review · 2026-12-13
 
-Free now validates CSV input size and cell limits, uses a fixed script digest and keeps comparisons local. The distribution includes a separate 40-row exercise and an example receipt generated from 2,000 fictional products. The downloadable Free ZIP is unchanged from the tested 0.16.2 build.
+CSV input size and cell limits are enforced. The app runs locally and distinguishes missed approved edits from unexpected changes. The repository includes a separate exercise with 40 fictional products.
 
-Free kiểm giới hạn tệp và ô, giới hạn mã thực thi theo mã băm và chạy tại máy. Gói tài liệu có thêm bài 40 dòng cùng báo cáo mẫu từ 2.000 mặt hàng giả. ZIP Free giữ nguyên bản 0.16.2 đã kiểm thử trên Chromium/Linux.
+Bản 0.16.2 giữ xử lý tại máy, kiểm tra kích thước đầu vào và tách thay đổi bị bỏ sót khỏi thay đổi ngoài kế hoạch. Repo có bài thử 40 mặt hàng giả.
