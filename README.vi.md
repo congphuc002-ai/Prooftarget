@@ -1,6 +1,6 @@
 # ProofTarget Free 0.16.2 beta
 
-[English](README.md) · [Bản phát hành v0.16.2-beta.1](../../releases/tag/v0.16.2-beta.1)
+[English](README.md) · [Bản phát hành v0.16.2-beta.1](https://github.com/congphuc002-ai/Prooftarget/releases/tag/v0.16.2-beta.1)
 
 Đối chiếu tệp CSV sau khi chỉnh sửa với danh sách thay đổi đã được duyệt riêng. ProofTarget dùng ID ổn định để tìm thay đổi bị bỏ sót hoặc nằm ngoài kế hoạch, kể cả khi thứ tự dòng thay đổi. Công cụ không xác định ai đã sửa và không theo dõi các bước trung gian.
 
